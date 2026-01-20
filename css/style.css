@@ -1,0 +1,398 @@
+@import url("https://fonts.googleapis.com/css2?family=Sunflower:wght@300&display=swap");
+.sunflower-light {
+  font-family: "Sunflower", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+html {
+  font-size: 12px;
+}
+@media all and (min-width: 768px) {
+  html {
+    font-size: 14px;
+  }
+}
+@media all and (min-width: 1200px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+body {
+  background-color: #fff;
+  color: #222;
+}
+
+header {
+  padding: 2rem;
+  background-color: #fcf9f9;
+}
+header div.mobile-search {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 3rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+header div.mobile-search img {
+  width: 1rem;
+}
+@media all and (min-width: 768px) {
+  header div.mobile-search {
+    display: none;
+  }
+}
+header nav {
+  width: 95%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+header nav h1 {
+  display: none;
+  color: #d46d6d;
+}
+@media all and (min-width: 768px) {
+  header nav h1 {
+    display: block;
+  }
+}
+header nav ul.icons {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+@media all and (min-width: 768px) {
+  header nav ul.icons {
+    width: auto;
+  }
+}
+header nav ul.icons li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0;
+}
+@media all and (min-width: 768px) {
+  header nav ul.icons li {
+    flex-direction: row;
+  }
+}
+header nav ul.icons li:hover {
+  transform: scale(1.1);
+}
+header nav ul.icons li img {
+  cursor: pointer;
+  width: 48px;
+}
+header nav ul.icons li p:nth-of-type(1) {
+  padding: 1.5rem 0;
+}
+header nav ul.icons li p:nth-of-type(2) {
+  position: absolute;
+  top: -8px;
+  left: 3rem;
+  background-image: linear-gradient(to bottom, #c58b8b 0%, #be5c5c 50%, #f0e2e2 100%);
+  color: #fff;
+  font-weight: bolder;
+  padding: 3px 13px;
+  border-radius: 13px;
+  border-bottom-left-radius: 0;
+}
+header nav ul.icons li.line::after {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #222;
+}
+header nav ul.help {
+  display: none;
+  cursor: pointer;
+}
+@media all and (min-width: 768px) {
+  header nav ul.help {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+  }
+}
+@media all and (min-width: 768px) {
+  header nav ul.help li:first-child {
+    display: none;
+  }
+}
+@media all and (min-width: 1200px) {
+  header nav ul.help li:first-child {
+    display: block;
+  }
+}
+header nav ul.help li:not(:first-child) {
+  background-color: #da7979;
+  padding: 0.5rem;
+  border-radius: 50%;
+}
+header nav ul.help li:not(:first-child) img {
+  width: 1rem;
+}
+header div.big-search {
+  display: none;
+}
+@media all and (min-width: 768px) {
+  header div.big-search {
+    display: block;
+  }
+}
+header div.big-search ul {
+  width: 95%;
+  max-width: 1024px;
+  margin: 1rem auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: stretch;
+  gap: 1rem;
+  color: #888;
+  border: 1px solid #888;
+  border-radius: 3rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+header div.big-search ul li {
+  cursor: pointer;
+  padding: 1rem 0.5rem 1rem 2rem;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+header div.big-search ul li h3 {
+  font-size: 0.8rem;
+  color: #333;
+}
+header div.big-search ul li p {
+  font-size: 0.8rem;
+}
+header div.big-search ul li:nth-child(1) {
+  flex: 1.5;
+}
+header div.big-search ul li:nth-child(4) {
+  flex: 1.5;
+}
+header div.big-search ul li:nth-child(4) .search-icon {
+  width: 1.5rem;
+  background-color: #da7777;
+  padding: 0.5rem;
+  border-radius: 50%;
+  position: relative;
+  z-index: 10;
+}
+header div.big-search ul li:nth-child(4) .search-icon:hover {
+  filter: brightness(0.7);
+}
+header div.big-search ul li:nth-child(2), header div.big-search ul li:nth-child(3) {
+  flex: 1;
+}
+header div.big-search ul li:hover {
+  background-color: #ccc;
+  border-radius: 3rem;
+}
+
+main {
+  box-sizing: border-box;
+  padding: 1rem;
+}
+
+main > section {
+  overflow: hidden;
+  cursor: pointer;
+}
+main > section .title {
+  font-size: 1.5rem;
+  font-weight: bolder;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+main > section .title .sub p {
+  display: inline-block;
+}
+main > section .title .sub-icons {
+  display: none;
+}
+@media all and (min-width: 768px) {
+  main > section .title .sub-icons {
+    display: block;
+  }
+}
+main > section .title .sub-icons p {
+  display: inline-block;
+  padding: 1rem;
+  border-radius: 40%;
+  border: 1px solid #888;
+  width: 2rem;
+  height: 2rem;
+  text-align: center;
+  line-height: 1.5rem;
+}
+main > section ul {
+  margin: 1rem 0;
+  width: 270%;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 1rem;
+}
+@media all and (min-width: 768px) {
+  main > section ul {
+    width: 150%;
+  }
+}
+@media all and (min-width: 1200px) {
+  main > section ul {
+    width: 100%;
+  }
+}
+main > section ul .card {
+  flex: 1;
+}
+main > section ul .card .image {
+  margin-bottom: 1rem;
+  box-sizing: border-box;
+  padding: 2rem;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  aspect-ratio: 1/1;
+  border-radius: 2rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+main > section ul .card .image:hover {
+  transform: scale(1.05);
+  transition: 2s;
+}
+main > section ul .card .image p {
+  background-color: #fff;
+  padding: 5px;
+  border-radius: 2rem;
+  cursor: pointer;
+}
+main > section ul .card .image img {
+  width: 2rem;
+  transition: 0.3s;
+}
+main > section ul .card .info p:nth-child(2) {
+  font-size: 13px;
+  color: #999;
+}
+main > section ul .card .info p:nth-child(3) {
+  font-size: 15px;
+}
+main > section ul .card .info p:nth-child(4) {
+  font-size: 12px;
+}
+
+main > section.seoul ul .card:nth-child(1) .image {
+  background-image: url(../images/img/seoul-01.jpg);
+}
+main > section.seoul ul .card:nth-child(2) .image {
+  background-image: url(../images/img/seoul-02.jpg);
+}
+main > section.seoul ul .card:nth-child(3) .image {
+  background-image: url(../images/img/seoul-03.jpg);
+}
+main > section.seoul ul .card:nth-child(4) .image {
+  background-image: url(../images/img/seoul-04.jpg);
+}
+main > section.seoul ul .card:nth-child(5) .image {
+  background-image: url(../images/img/seoul-05.jpg);
+}
+main > section.seoul ul .card:nth-child(6) .image {
+  background-image: url(../images/img/seoul-06.jpg);
+}
+
+main > section.jeju ul .card:nth-child(1) .image {
+  background-image: url(../images/img/jeju-01.jpg);
+}
+main > section.jeju ul .card:nth-child(2) .image {
+  background-image: url(../images/img/jeju-02.jpg);
+}
+main > section.jeju ul .card:nth-child(3) .image {
+  background-image: url(../images/img/jeju-03.jpg);
+}
+main > section.jeju ul .card:nth-child(4) .image {
+  background-image: url(../images/img/jeju-04.jpg);
+}
+main > section.jeju ul .card:nth-child(5) .image {
+  background-image: url(../images/img/jeju-05.jpg);
+}
+main > section.jeju ul .card:nth-child(6) .image {
+  background-image: url(../images/img/jeju-06.jpg);
+}
+
+main > section.host ul .card:nth-child(1) .image {
+  background-image: url(../images/img/host-01.jpg);
+}
+main > section.host ul .card:nth-child(2) .image {
+  background-image: url(../images/img/host-02.jpg);
+}
+main > section.host ul .card:nth-child(3) .image {
+  background-image: url(../images/img/host-03.jpg);
+}
+main > section.host ul .card:nth-child(4) .image {
+  background-image: url(../images/img/host-04.jpg);
+}
+main > section.host ul .card:nth-child(5) .image {
+  background-image: url(../images/img/host-05.jpg);
+}
+main > section.host ul .card:nth-child(6) .image {
+  background-image: url(../images/img/host-06.jpg);
+}
+
+footer {
+  padding: 3rem;
+  cursor: pointer;
+  background-color: #fcf9f9;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+footer ul li {
+  font-size: 1rem;
+  padding: 3px;
+}
+footer div.sns-icon {
+  display: flex;
+}
+footer div.sns-icon img {
+  padding: 5px;
+  width: 25px;
+}/*# sourceMappingURL=style.css.map */
